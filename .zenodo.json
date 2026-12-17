@@ -1,0 +1,33 @@
+{
+  "title": "Critical coding tails for prescribed planar binary covariance kernels",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "foundanotusedname"
+    }
+  ],
+  "upload_type": "publication",
+  "publication_type": "preprint",
+  "license": "cc-by-4.0",
+  "keywords": [
+    "finitary factors",
+    "hyperuniformity",
+    "coding radius",
+    "prescribed covariance"
+  ],
+  "description": "<p>At half filling on the square lattice, we realize prescribed rank-two, finitely supported zero-sum covariances with nonpositive off-diagonal coefficients as binary finitary factors of i.i.d. The coding-radius tail is of order at most the inverse square of the radius, and the second coding-radius moment diverges for every finitary realization. Exact covariance repair also gives a weighted neighborhood that includes mixed-sign kernels.</p><p>The archive contains the preprint PDF, its LaTeX source, and four Lean 4.19.0 modules with 64 finite certificates and accompanying exact Python checks. The analytic and probabilistic arguments are given in the manuscript.</p><p>The maintained sources are in the <a href=\"https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.0.0/papers/planar-covariance-kernels\">Two-Point Realizability repository</a>.</p><p><strong>AI-assisted research disclosure.</strong> The author used large language model tools to assist with mathematical exploration, drafting and editing, literature checks, and preparation of the Lean and Python verification files.</p><p>The manuscript uses CC BY 4.0 and the verification code uses MIT.</p>",
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.0.0/papers/planar-covariance-kernels",
+      "relation": "isSupplementedBy",
+      "resource_type": "software",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25334365",
+      "relation": "isDerivedFrom",
+      "resource_type": "publication-preprint",
+      "scheme": "doi"
+    }
+  ]
+}

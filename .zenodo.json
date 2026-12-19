@@ -1,6 +1,6 @@
 {
-  "title": "Critical coding tails for prescribed planar binary covariance kernels",
-  "version": "1.0.0",
+  "title": "Sharp coding tails for prescribed planar binary covariances",
+  "version": "1.1.0",
   "creators": [
     {
       "name": "foundanotusedname"
@@ -15,10 +15,10 @@
     "coding radius",
     "prescribed covariance"
   ],
-  "description": "<p>At half filling on the square lattice, we realize prescribed rank-two, finitely supported zero-sum covariances with nonpositive off-diagonal coefficients as binary finitary factors of i.i.d. The coding-radius tail is of order at most the inverse square of the radius, and the second coding-radius moment diverges for every finitary realization. Exact covariance repair also gives a weighted neighborhood that includes mixed-sign kernels.</p><p>The archive contains the preprint PDF, its LaTeX source, and four Lean 4.19.0 modules with 64 finite certificates and accompanying exact Python checks. The analytic and probabilistic arguments are given in the manuscript.</p><p>The maintained sources are in the <a href=\"https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.0.0/papers/planar-covariance-kernels\">Two-Point Realizability repository</a>.</p><p><strong>AI-assisted research disclosure.</strong> The author used large language model tools to assist with mathematical exploration, drafting and editing, literature checks, and preparation of the Lean and Python verification files.</p><p>The manuscript uses CC BY 4.0 and the verification code uses MIT.</p>",
+  "description": "<p>At half filling on the square lattice, we realize prescribed finite-support, zero-sum covariances with nonpositive off-diagonal coefficients whose support generates a rank-two group. The coding-radius tail is bounded above by a constant times (1 + r)⁻². Every representation has local prediction error at least a positive constant times (1 + r)⁻² at each radius. We also treat mixed-sign perturbations. For nearest neighbors with weak-axis weight ε, the optimal all-radius tail constant has order ε⁻².</p><p><strong>Formal verification.</strong> Lean 4.19.0 and Mathlib verify the equal-weight nearest-neighbor construction, its critical moments and selected extensions. The general rank-two and weighted results, the lower bound at every radius and the weak-axis estimates are proved on paper. The four accompanying Lean modules check 64 finite steps. The full Mathlib development is separate.</p><p><strong>AI-assisted research disclosure.</strong> The author used OpenAI Codex agents for mathematical reasoning, proof development, computational experiments, Lean formalization, reference checks, and drafting and editing. The author takes responsibility for the mathematical claims, citations and presentation.</p><p><a href=\"https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.1.0/papers/planar-covariance-kernels\">Versioned manuscript and verification files</a>. The manuscript uses CC BY 4.0 and the verification code uses MIT.</p>",
   "related_identifiers": [
     {
-      "identifier": "https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.0.0/papers/planar-covariance-kernels",
+      "identifier": "https://github.com/foundanotusedname/two-point-realizability/tree/planar-covariance-v1.1.0/papers/planar-covariance-kernels",
       "relation": "isSupplementedBy",
       "resource_type": "software",
       "scheme": "url"
